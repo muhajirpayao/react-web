@@ -1,0 +1,30 @@
+.navbar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 20px 170px;
+    font-family: 'outfit';
+}
+.nav-menu{
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+    gap: 60px;
+    font-size: 17px;
+    cursor: pointer;
+}
+.nav-menu:hover{
+    border: solid 2px;
+    padding: 20px 40px;
+}
+
+.nav-connect{
+    padding: 10px 20px;
+    border-radius: 30px;
+    background: linear-gradient(250deg, rgb(170, 116, 15) 0.36%, rgb(222, 74, 140) 102%);
+    font-size: 12px;
+    transition: 0.5s;
+}
+.nav-connect:hover{
+    transform: scale(1.05);
+}

@@ -1,0 +1,37 @@
+.About{
+display: flex;
+align-items: center;
+gap: 30px;
+flex-direction: column;
+margin: 0;
+}
+.About img{
+    margin-top: 20px;
+    width: 130px;
+    height: 130px;
+    border-radius: 100px;
+}
+.About h1{
+    font-size: 50px;
+}
+.about-action{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    font-size: 20px;
+    font-weight: 200;
+}
+
+.Click-action{
+    padding: 15px 40px;
+    background: linear-gradient(250deg, rgb(170, 116, 15) 0.36%, rgb(222, 74, 140) 102%);
+    border-radius: 20px;
+    cursor: pointer;
+}
+.resume-action{
+    border-radius: 20px;
+    padding: 15px 40px;
+    border: solid 2px #000000;
+    cursor: pointer;
+}
+
